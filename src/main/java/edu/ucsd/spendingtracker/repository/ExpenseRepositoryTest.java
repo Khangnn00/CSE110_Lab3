@@ -19,8 +19,7 @@ public class ExpenseRepositoryTest {
         repository = new ExpenseRepository(dataSource);
     }
     @Test
-
-    @DisplayName("Test that getTotal() correctly sums multiple expenses")
+    @DisplayName("Test that getTotalSpending() correctly sums multiple expenses")
 
     void testGetTotalCalculatesCorrectSum() {
         repository.addExpense(new Expense("Coffee", Category.FOOD, 5.50));
@@ -28,14 +27,13 @@ public class ExpenseRepositoryTest {
         15.00));
         repository.addExpense(new Expense("Movie", Category.ENTERTAINMENT,
         10.00));
-        double total = repository.getTotal();
-        assertEquals(40.50, total);
+        double total = repository.getTotalSpending();
+        assertEquals(30.50, total);
     }
     @Test
-
-    @DisplayName("Test that getTotal() returns 0.0 when no expenses exist")
+    @DisplayName("Test that getTotalSpending() returns 0.0 when no expenses exist")
 
     void testGetTotalWithEmptyList() {
-        assertEquals(0.0, repository.getTotal());
+        assertEquals(0.0, repository.getTotalSpending());
     }
 }
