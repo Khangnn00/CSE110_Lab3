@@ -15,10 +15,10 @@ public class Model {
         repository.addExpense(e);
     }
 
-   public List<Expense> getExpenses() {
+    public List<Expense> getExpenses() {
         return repository.getExpenses();
-   }
-   public double getTotalSpending() {
-        return repository.getTotalSpending();
+    }
+    public double getTotalSpending() {
+        return repository.getTotal();
     }
 }

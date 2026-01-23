@@ -8,6 +8,8 @@ import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.DisplayName;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
+import edu.ucsd.spendingtracker.repository.ExpenseRepository;
+
 public class ExpenseRepositoryTest {
     private ExpenseRepository repository;
     private InMemoryDataSource dataSource;
